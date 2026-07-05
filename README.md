@@ -1,4 +1,6 @@
-<h1 align="center">Hi, I'm Sai Phyo Hein 👋</h1>
+<p align="center">
+  <img src="./header.svg" alt="Hi, I'm Sai Phyo Hein" />
+</p>
 <p align="center">AI / Backend Engineer — multimodal agents, serverless ML, data pipelines</p>
 
 <p align="center">
