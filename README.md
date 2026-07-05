@@ -1,9 +1,9 @@
-<p align="center">
+<p align="start">
   <img src="./header.svg" alt="Hi, I'm Sai Phyo Hein" />
 </p>
-<p align="center">AI / Backend Engineer — multimodal agents, serverless ML, data pipelines</p>
+<p align="start">AI / Backend Engineer — multimodal agents, serverless ML, data pipelines</p>
 
-<p align="center">
+<p align="start">
   <a href="https://www.linkedin.com/in/saiphyohein">LinkedIn</a> ·
   <a href="mailto:phyohein.1196@gmail.com">Email</a>
 </p>
